@@ -1,0 +1,5 @@
+0.1900
+salle_1 4 20.000 TV,Wi-Fi
+salle_2 8 35.000 Projecteur,Tableau_blanc,Wi-Fi
+salle_3 12 55.000 Projecteur,Visioconference,Wi-Fi
+salle_4 20 90.000 Scene,Sonorisation,Projecteur,Wi-Fi
